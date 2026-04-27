@@ -1,0 +1,7 @@
+# utilities
+license-helper*
+utils/
+utils.sh
+
+# licensed book
+*.pdf
